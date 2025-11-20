@@ -1,0 +1,22 @@
+# Pydantic Tutorial Requirements
+# Python 3.8+
+
+# Core dependencies
+pydantic>=2.0.0
+pydantic[email]
+
+# FastAPI (for notebook 8)
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+
+# Jupyter for running notebooks
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.25.0
+
+# Type checking (optional but recommended)
+mypy>=1.5.0
+
+# Development tools (optional)
+black>=23.0.0
+ruff>=0.0.285
